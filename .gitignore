@@ -1,0 +1,23 @@
+# Virtual Environment
+venv/
+.env/
+ENV/
+new_ml_assignment/
+
+# Python cache
+_pycache_/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
